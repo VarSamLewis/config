@@ -1,0 +1,25 @@
+# Nix build results
+result
+result-*
+
+# Nix flake lock backups
+*.lock.bak
+
+# Secrets and runtime state that should never be committed.
+# If you re-add dotfiles, exclude things like browser profiles, cookies,
+# credentials, caches and telemetry here or, better, keep them out of the repo.
+dotfiles/pulse/
+dotfiles/mozilla/
+dotfiles/go/telemetry/
+
+# Nested package manager / VCS directories that sometimes live inside config
+# folders. These should not be copied into the Nix store.
+dotfiles/**/.git/
+dotfiles/**/node_modules/
+dotfiles/**/.cache/
+
+# Editor / OS noise
+*.swp
+*.swo
+*~
+.DS_Store

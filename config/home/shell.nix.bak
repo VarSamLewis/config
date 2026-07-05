@@ -1,0 +1,31 @@
+# Shell configuration.
+#
+# Sets up Zsh with completion, autosuggestions and syntax highlighting, plus
+# the Starship prompt and zoxide directory jumper.
+{ username, pkgs, ... }:
+
+{
+  programs.zsh = {
+    enable = true;
+    enableCompletion = true;           # Tab completion for commands and arguments.
+    autosuggestion.enable = true;      # Greyed-out command suggestions as you type.
+    syntaxHighlighting.enable = true;  # Colour valid/invalid commands in real time.
+
+    # Commands run for every interactive Zsh shell.
+    initContent = ''
+      eval "$(starship init zsh)"
+      eval "$(zoxide init zsh)"
+    '';
+  };
+
+  # home-manager core settings for this user.
+  home.username = username;
+  home.homeDirectory = "/home/${username}";
+  home.stateVersion = "26.05";
+
+  # Enable the home-manager command-line tool in the user environment.
+  programs.home-manager.enable = true;
+
+  # Ensure standard XDG environment variables are set.
+  xdg.enable = true;
+}

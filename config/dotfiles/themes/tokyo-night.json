@@ -1,0 +1,20 @@
+{
+  "name": "Tokyo Night",
+  "wallpaper": "/etc/nixos/dotfiles/wallpapers/tokyo-night.jpg",
+  "colors": {
+    "bg": "#1a1b26",
+    "bg_dark": "#16161e",
+    "bg_highlight": "#292e42",
+    "fg": "#c0caf5",
+    "fg_dark": "#a9b1d6",
+    "fg_gutter": "#3b4261",
+    "blue": "#7aa2f7",
+    "cyan": "#7dcfff",
+    "magenta": "#bb9af7",
+    "orange": "#ff9e64",
+    "yellow": "#e0af68",
+    "green": "#9ece6a",
+    "red": "#f7768e",
+    "white": "#c0caf5"
+  }
+}

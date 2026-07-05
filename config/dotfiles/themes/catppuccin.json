@@ -1,0 +1,20 @@
+{
+  "name": "Catppuccin Mocha",
+  "wallpaper": "/etc/nixos/dotfiles/wallpapers/catppuccin.jpg",
+  "colors": {
+    "bg": "#1e1e2e",
+    "bg_dark": "#181825",
+    "bg_highlight": "#313244",
+    "fg": "#cdd6f4",
+    "fg_dark": "#a6adc8",
+    "fg_gutter": "#45475a",
+    "blue": "#89b4fa",
+    "cyan": "#94e2d5",
+    "magenta": "#f5c2e7",
+    "orange": "#fab387",
+    "yellow": "#f9e2af",
+    "green": "#a6e3a1",
+    "red": "#f38ba8",
+    "white": "#cdd6f4"
+  }
+}

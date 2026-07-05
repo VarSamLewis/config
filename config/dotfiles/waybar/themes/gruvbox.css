@@ -1,0 +1,63 @@
+/* Gruvbox Dark */
+* {
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 13px;
+  min-height: 0;
+}
+
+window#waybar {
+  background-color: #282828;
+  color: #ebdbb2;
+  border-bottom: 2px solid #458588;
+}
+
+#workspaces button {
+  padding: 0 10px;
+  color: #d5c4a1;
+}
+
+#workspaces button.focused,
+#workspaces button.active {
+  color: #282828;
+  background-color: #458588;
+}
+
+#workspaces button.urgent {
+  background-color: #cc241d;
+  color: #282828;
+}
+
+#clock,
+#cpu,
+#memory,
+#battery,
+#network,
+#pulseaudio,
+#tray {
+  padding: 0 10px;
+  margin: 0 4px;
+}
+
+#clock {
+  color: #d79921;
+}
+
+#cpu {
+  color: #98971a;
+}
+
+#memory {
+  color: #b16286;
+}
+
+#battery {
+  color: #689d6a;
+}
+
+#network {
+  color: #458588;
+}
+
+#pulseaudio {
+  color: #d65d0e;
+}

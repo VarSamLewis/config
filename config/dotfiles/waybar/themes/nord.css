@@ -1,0 +1,63 @@
+/* Nord */
+* {
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 13px;
+  min-height: 0;
+}
+
+window#waybar {
+  background-color: #2e3440;
+  color: #d8dee9;
+  border-bottom: 2px solid #5e81ac;
+}
+
+#workspaces button {
+  padding: 0 10px;
+  color: #a3aecb;
+}
+
+#workspaces button.focused,
+#workspaces button.active {
+  color: #2e3440;
+  background-color: #5e81ac;
+}
+
+#workspaces button.urgent {
+  background-color: #bf616a;
+  color: #2e3440;
+}
+
+#clock,
+#cpu,
+#memory,
+#battery,
+#network,
+#pulseaudio,
+#tray {
+  padding: 0 10px;
+  margin: 0 4px;
+}
+
+#clock {
+  color: #ebcb8b;
+}
+
+#cpu {
+  color: #a3be8c;
+}
+
+#memory {
+  color: #b48ead;
+}
+
+#battery {
+  color: #88c0d0;
+}
+
+#network {
+  color: #5e81ac;
+}
+
+#pulseaudio {
+  color: #d08770;
+}
